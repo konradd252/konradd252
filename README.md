@@ -1,15 +1,16 @@
-# 👋 Cześć na moim profilu!
+# 👋 Konrad — Profile Overview
 
-Jestem właścicielem projektu **WestRP** oraz członkiem zespołu **NPK Team Studio**.
-
----
-
-### 📌 Czym się zajmuję?
-* 👑 **WestRP** — Prowadzenie i rozwój projektu serwera FiveM
-* 🤝 **NPK Team Studio** — Praca w zespole i wsparcie projektów NPK
+Witaj na moim profilu GitHub! Jestem założycielem projektu **WestRP** oraz członkiem **NPK Team Studio**. 
 
 ---
 
-### 🔗 Linki i Kontakt
+### 📌 O mnie & Projekty
+* 👑 **WestRP** — Właściciel oraz osoba odpowiedzialna za zarządzanie i rozwój projektu FiveM.
+* 🤝 **NPK Team Studio** — Członek zespołu wspierający działania i inicjatywy NPK.
+
+---
+
+### 📬 Kontakt i Ogólnoświatowe Linki
+* 📧 **E-mail:** [konrad@npkteam.pl](mailto:konrad@npkteam.pl)
 * 👑 **Discord WestRP:** [discord.gg/westrppl](https://discord.gg/westrppl)
 * 🤝 **Discord NPK Team Studio:** [discord.gg/zZj4bNMuf7](https://discord.gg/zZj4bNMuf7)
