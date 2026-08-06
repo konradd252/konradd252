@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Welcome to my Profile!</b><br>
+  <b>Welcome to my Profile! 👋</b><br>
   <img src="https://komarev.com/ghpvc/?username=konradd252&color=blue&style=flat-square" alt="Profile views" />
 </p>
 
@@ -59,5 +59,5 @@
 
 ### <img src="https://api.iconify.design/octicon:person-16.svg?color=%2358a6ff" width="22" height="22" /> About Me
 
-* <img src="https://api.iconify.design/octicon:crown-16.svg?color=%23e3b341" width="16" height="16" /> **WestRP** — Właściciel oraz osoba odpowiedzialna za zarządzanie i rozwój projektu FiveM.
+* <img src="./sygnet.png" width="18" height="18" /> **WestRP** — Właściciel oraz osoba odpowiedzialna za zarządzanie i rozwój projektu FiveM.
 * <img src="https://api.iconify.design/octicon:people-16.svg?color=%2358a6ff" width="16" height="16" /> **NPK Team Studio** — Członek zespołu wspierający działania i inicjatywy NPK.
