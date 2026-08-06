@@ -15,6 +15,15 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mOnteySZEF?tab=followers">
+    <img src="https://img.shields.io/github/followers/mOnteySZEF?label=FOLLOW&style=for-the-badge&color=185adb&logo=github" alt="Followers" />
+  </a>
+  <a href="https://github.com/mOnteySZEF?tab=repositories">
+    <img src="https://img.shields.io/github/stars/mOnteySZEF?label=STARS&style=for-the-badge&color=52ab98" alt="Stars" />
+  </a>
+</p>
+
+<p align="center">
   <a href="mailto:konrad@npkteam.pl">
     <img src="https://img.shields.io/badge/E--mail-konrad%40npkteam.pl-blue?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
