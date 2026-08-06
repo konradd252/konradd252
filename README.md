@@ -1,16 +1,52 @@
-# 👋 Konrad — Profile Overview
+<h1 align="center">💙 Konrad</h1>
 
-Witaj na moim profilu GitHub! Jestem założycielem projektu **WestRP** oraz członkiem **NPK Team Studio**. 
+<p align="center">
+  <i>FiveM Developer • WestRP Owner • NPK Team Member</i>
+</p>
+
+<p align="center">
+  <b>Welcome to my Profile! 👋</b><br>
+  <img src="https://komarev.com/ghpvc/?username=mOnteySZEF&color=blue&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
+  <b>FiveM Server:</b> <a href="https://discord.gg/westrppl">WestRP</a><br>
+  <b>Studio:</b> <a href="https://discord.gg/zZj4bNMuf7">NPK Team Studio</a>
+</p>
+
+<p align="center">
+  <a href="mailto:konrad@npkteam.pl">
+    <img src="https://img.shields.io/badge/E--mail-konrad%40npkteam.pl-blue?style=for-the-badge&logo=gmail" alt="Email" />
+  </a>
+  <a href="https://discord.gg/westrppl">
+    <img src="https://img.shields.io/badge/Discord-WestRP-5865F2?style=for-the-badge&logo=discord" alt="Discord WestRP" />
+  </a>
+  <a href="https://discord.gg/zZj4bNMuf7">
+    <img src="https://img.shields.io/badge/Discord-NPK%20Studio-5865F2?style=for-the-badge&logo=discord" alt="Discord NPK" />
+  </a>
+</p>
 
 ---
 
-### 📌 O mnie & Projekty
+### 🧰 Languages and Tools
+
+<p align="left">
+  <a href="https://www.lua.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="lua" width="40" height="40"/>
+  </a>
+</p>
+
+---
+
+### 📊 Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mOnteySZEF&show_icons=true&theme=dark&hide_border=true" alt="Konrad's GitHub Stats" />
+</p>
+
+---
+
+### 🔗 🧑‍💻 About Me
+
 * 👑 **WestRP** — Właściciel oraz osoba odpowiedzialna za zarządzanie i rozwój projektu FiveM.
 * 🤝 **NPK Team Studio** — Członek zespołu wspierający działania i inicjatywy NPK.
-
----
-
-### 📬 Kontakt i Ogólnoświatowe Linki
-* 📧 **E-mail:** [konrad@npkteam.pl](mailto:konrad@npkteam.pl)
-* 👑 **Discord WestRP:** [discord.gg/westrppl](https://discord.gg/westrppl)
-* 🤝 **Discord NPK Team Studio:** [discord.gg/zZj4bNMuf7](https://discord.gg/zZj4bNMuf7)
