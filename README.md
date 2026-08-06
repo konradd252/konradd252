@@ -1,22 +1,25 @@
 <h1 align="center">
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" height="30" /> Konrad
 </h1>
+
 <p align="center">
   <i>FiveM Developer • WestRP Owner • NPK Team Member</i>
 </p>
+
 <p align="center">
   <b>Welcome to my Profile! 👋</b><br>
   <img src="https://komarev.com/ghpvc/?username=konradd252&color=blue&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="./Logo-w-pełnej-formie.svg" alt="WestRP Logo" width="320"/>
+  <img src="./westrp-logo.png" alt="WestRP Logo" width="340"/>
 </p>
 
 <p align="center">
   <b>FiveM Server:</b> <a href="https://discord.gg/westrppl">WestRP</a><br>
   <b>Studio:</b> <a href="https://discord.gg/zZj4bNMuf7">NPK Team Studio</a>
 </p>
+
 <p align="center">
   <a href="https://github.com/konradd252?tab=followers">
     <img src="https://img.shields.io/github/followers/konradd252?label=FOLLOW&style=for-the-badge&color=185adb&logo=github" alt="Followers" />
@@ -25,6 +28,7 @@
     <img src="https://img.shields.io/github/stars/konradd252?label=STARS&style=for-the-badge&color=52ab98" alt="Stars" />
   </a>
 </p>
+
 <p align="center">
   <a href="mailto:konrad@npkteam.pl">
     <img src="https://img.shields.io/badge/E--mail-konrad%40npkteam.pl-blue?style=for-the-badge&logo=gmail" alt="Email" />
@@ -56,5 +60,5 @@
 ---
 
 ### <img src="https://api.iconify.design/octicon:person-16.svg?color=%2358a6ff" width="22" height="22" /> About Me
-* <img src="./Logo-w-pełnej-formie.svg" width="22" height="22" /> **WestRP** — Właściciel oraz osoba odpowiedzialna za zarządzanie i rozwój projektu FiveM.
+* <img src="./westrp-logo.png" width="20" height="20" /> **WestRP** — Właściciel oraz osoba odpowiedzialna za zarządzanie i rozwój projektu FiveM.
 * <img src="https://api.iconify.design/octicon:people-16.svg?color=%2358a6ff" width="16" height="16" /> **NPK Team Studio** — Członek zespołu wspierający działania i inicjatywy NPK.
