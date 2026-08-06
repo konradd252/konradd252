@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Welcome to my Profile! 👋</b><br>
-  <img src="https://komarev.com/ghpvc/?username=mOnteySZEF&color=blue&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=konradd252&color=blue&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -15,11 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mOnteySZEF?tab=followers">
-    <img src="https://img.shields.io/github/followers/mOnteySZEF?label=FOLLOW&style=for-the-badge&color=185adb&logo=github" alt="Followers" />
+  <a href="https://github.com/konradd252?tab=followers">
+    <img src="https://img.shields.io/github/followers/konradd252?label=FOLLOW&style=for-the-badge&color=185adb&logo=github" alt="Followers" />
   </a>
-  <a href="https://github.com/mOnteySZEF?tab=repositories">
-    <img src="https://img.shields.io/github/stars/mOnteySZEF?label=STARS&style=for-the-badge&color=52ab98" alt="Stars" />
+  <a href="https://github.com/konradd252?tab=repositories">
+    <img src="https://img.shields.io/github/stars/konradd252?label=STARS&style=for-the-badge&color=52ab98" alt="Stars" />
   </a>
 </p>
 
@@ -50,7 +50,7 @@
 ### 📊 Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mOnteySZEF&show_icons=true&theme=dark&hide_border=true" alt="Konrad's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=konradd252&show_icons=true&theme=dark&hide_border=true" alt="Konrad's GitHub Stats" />
 </p>
 
 ---
