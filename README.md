@@ -1,64 +1,97 @@
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" height="30" /> Konrad
-</h1>
+<div align="center">
 
-<p align="center">
-  <i>FiveM Developer • WestRP Owner • NPK Team Member</i>
+<img src="./westrp-logo.png#gh-dark-mode-only" width="120" alt="WestRP" />
+<img src="./westrp-logo-dark.png#gh-light-mode-only" width="120" alt="WestRP" />
+
+# Cześć, tu Konrad 👋
+
+**FiveM Developer • Właściciel WestRP • Członek NPK Team**
+
+![Profile views](https://komarev.com/ghpvc/?username=konradd252&color=0f6fff&style=flat-square&label=Odwiedziny)
+[![Discord WestRP](https://img.shields.io/discord/0?color=5865F2&label=Discord%20WestRP&logo=discord&logoColor=white&style=flat-square)](https://discord.gg/jwFuBe6tU8)
+[![GitHub followers](https://img.shields.io/github/followers/konradd252?label=Obserwujący&style=flat-square&color=0f6fff&logo=github)](https://github.com/konradd252?tab=followers)
+
+</div>
+
+<br>
+
+## O mnie
+
+Od kilku lat siedzę w świecie FiveM, głównie po stronie developerskiej i zarządzania projektami RP. Prowadzę **WestRP** i wspieram działania **NPK Team** oraz **NPK Studios** przy tworzeniu autorskich skryptów i systemów pod nasze serwery.
+
+<br>
+
+## Projekty
+
+<table>
+<tr>
+<td width="110" align="center">
+<img src="./westrp-logo.png" width="70" alt="WestRP logo">
+</td>
+<td>
+
+### WestRP
+Polski serwer **FiveM Roleplay** oparty w całości na autorskich skryptach. Bez whitelisty, bez egzaminów — wchodzisz i grasz. Serwer tworzy studio NPK Studios.
+
+[![Strona](https://img.shields.io/badge/Strona-westrp.pl-0f6fff?style=flat-square)](https://westrp.pl/)
+[![Discord](https://img.shields.io/badge/Discord-Dołącz-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/jwFuBe6tU8)
+
+</td>
+</tr>
+<tr>
+<td width="110" align="center">
+<img src="./npk-sygnet.png" width="60" alt="NPK sygnet">
+</td>
+<td>
+
+### NPK Studios
+Software house stojący za WestRP. Piszemy strony internetowe, boty Discord, skrypty FiveM, pluginy do Minecrafta i modele 3D — od zera, bez gotowych paczek.
+
+[![Strona](https://img.shields.io/badge/Strona-npkstudios.pl-0f6fff?style=flat-square)](https://npkstudios.pl/)
+[![Sklep](https://img.shields.io/badge/Sklep-Zobacz-1a1a1a?style=flat-square)](https://npkstudios.pl/products)
+[![Dokumentacja](https://img.shields.io/badge/Docs-docs.npkstudios.pl-1a1a1a?style=flat-square)](https://docs.npkstudios.pl)
+
+</td>
+</tr>
+<tr>
+<td width="110" align="center">
+<img src="./npk-sygnet.png" width="60" alt="NPK sygnet">
+</td>
+<td>
+
+### NPK Team
+Ekipa, która stoi za projektami — połączyła nas wspólna pasja do RP jeszcze zanim powstało cokolwiek innego. Dziś to też portfolio naszych realizacji.
+
+[![Strona](https://img.shields.io/badge/Strona-npkteam.pl-0f6fff?style=flat-square)](https://www.npkteam.pl/)
+[![Discord](https://img.shields.io/badge/Discord-Dołącz-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/npkstudios)
+[![GitHub](https://img.shields.io/badge/GitHub-NPK--Studios-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NPK-Studios)
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## Stack
+
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" width="42" height="42" alt="Lua" title="Lua" />
 </p>
 
-<p align="center">
-  <b>Welcome to my Profile! 👋</b><br>
-  <img src="https://komarev.com/ghpvc/?username=konradd252&color=blue&style=flat-square" alt="Profile views" />
-</p>
+<br>
 
-<p align="center">
-  <img src="./westrp-logo.png" alt="WestRP Logo" width="340"/>
-</p>
+## Statystyki
 
-<p align="center">
-  <b>FiveM Server:</b> <a href="https://discord.gg/westrppl">WestRP</a><br>
-  <b>Studio:</b> <a href="https://discord.gg/zZj4bNMuf7">NPK Team Studio</a>
-</p>
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=konradd252&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Statystyki GitHub" width="48%" />
+</div>
 
-<p align="center">
-  <a href="https://github.com/konradd252?tab=followers">
-    <img src="https://img.shields.io/github/followers/konradd252?label=FOLLOW&style=for-the-badge&color=185adb&logo=github" alt="Followers" />
-  </a>
-  <a href="https://github.com/konradd252?tab=repositories">
-    <img src="https://img.shields.io/github/stars/konradd252?label=STARS&style=for-the-badge&color=52ab98" alt="Stars" />
-  </a>
-</p>
+<br>
 
-<p align="center">
-  <a href="mailto:konrad@npkteam.pl">
-    <img src="https://img.shields.io/badge/E--mail-konrad%40npkteam.pl-blue?style=for-the-badge&logo=gmail" alt="Email" />
-  </a>
-  <a href="https://discord.gg/westrppl">
-    <img src="https://img.shields.io/badge/Discord-WestRP-5865F2?style=for-the-badge&logo=discord" alt="Discord WestRP" />
-  </a>
-  <a href="https://discord.gg/zZj4bNMuf7">
-    <img src="https://img.shields.io/badge/Discord-NPK%20Studio-5865F2?style=for-the-badge&logo=discord" alt="Discord NPK" />
-  </a>
-</p>
+## Kontakt
 
----
+[![E-mail](https://img.shields.io/badge/E--mail-konrad%40npkteam.pl-0f6fff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:konrad@npkteam.pl)
+[![Discord WestRP](https://img.shields.io/badge/Discord-WestRP-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jwFuBe6tU8)
+[![Discord NPK](https://img.shields.io/badge/Discord-NPK-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/npkstudios)
 
-### <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="22" height="22" /> Languages and Tools
-<p align="left">
-  <a href="https://www.lua.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="lua" width="40" height="40"/>
-  </a>
-</p>
-
----
-
-### <img src="https://api.iconify.design/octicon:graph-16.svg?color=%2358a6ff" width="22" height="22" /> Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=konradd252&show_icons=true&theme=dark&hide_border=true" alt="Konrad's GitHub Stats" />
-</p>
-
----
-
-### <img src="https://api.iconify.design/octicon:person-16.svg?color=%2358a6ff" width="22" height="22" /> About Me
-* <img src="./westrp-logo.png" width="20" height="20" /> **WestRP** — Właściciel oraz osoba odpowiedzialna za zarządzanie i rozwój projektu FiveM.
-* <img src="https://api.iconify.design/octicon:people-16.svg?color=%2358a6ff" width="16" height="16" /> **NPK Team Studio** — Członek zespołu wspierający działania i inicjatywy NPK.
+</div>
