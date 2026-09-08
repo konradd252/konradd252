@@ -63,10 +63,6 @@ Software house stojący za WestRP. Piszemy strony internetowe, boty Discord, skr
 Ekipa, która stoi za projektami — połączyła nas wspólna pasja do RP jeszcze zanim powstało cokolwiek innego. To ta sama ekipa co NPK Studios, tylko strona portfolio.
 
 [![Strona](https://img.shields.io/badge/Strona-npkteam.pl-0f6fff?style=flat-square)](https://www.npkteam.pl/)
-[![Discord](https://img.shields.io/badge/Discord-Dołącz-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/npkstudios)
-[![Sklep](https://img.shields.io/badge/Sklep-Zobacz-1a1a1a?style=flat-square)](https://npkstudios.pl/products)
-[![Dokumentacja](https://img.shields.io/badge/Docs-docs.npkstudios.pl-1a1a1a?style=flat-square)](https://docs.npkstudios.pl)
-[![GitHub](https://img.shields.io/badge/GitHub-NPK--Studios-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NPK-Studios)
 
 </td>
 </tr>
