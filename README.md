@@ -17,7 +17,7 @@
 
 ## O mnie
 
-W FiveM siedzę od dłuższego czasu — pierwszy projekt, przy którym łapałem doświadczenie, to była **PlanetaRP**. Po kilku latach przerwy wróciłem do robienia serwerów, tym razem z nową ekipą i dużo większym tupetem. Efekt tego to **WestRP**, które prowadzę razem z **NPK Team** / **NPK Studios**.
+W FiveM siedzę od dłuższego czasu — pierwszy projekt, przy którym łapałem doświadczenie, to była **PlanetaRP**. Po kilku latach przerwy wróciłem do robienia serwerów, tym razem z nową ekipą i dużo większym tupetem. Programowania uczę się dopiero od niedawna, więc nie jestem żadnym wyjadaczem, ale się rozwijam. Efekt tego wszystkiego to **WestRP**, które prowadzę razem z **NPK Team** / **NPK Studios**.
 
 <br>
 
