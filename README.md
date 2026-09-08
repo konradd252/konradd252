@@ -17,7 +17,7 @@
 
 ## O mnie
 
-Od kilku lat siedzę w świecie FiveM, głównie po stronie developerskiej i zarządzania projektami RP. Prowadzę **WestRP** i wspieram działania **NPK Team** oraz **NPK Studios** przy tworzeniu autorskich skryptów i systemów pod nasze serwery.
+W FiveM siedzę od dłuższego czasu — pierwszy projekt, przy którym łapałem doświadczenie, to była **PlanetaRP**. Po kilku latach przerwy wróciłem do robienia serwerów, tym razem z nową ekipą i dużo większym tupetem. Efekt tego to **WestRP**, które prowadzę razem z **NPK Team** / **NPK Studios**.
 
 <br>
 
@@ -60,10 +60,12 @@ Software house stojący za WestRP. Piszemy strony internetowe, boty Discord, skr
 <td>
 
 ### NPK Team
-Ekipa, która stoi za projektami — połączyła nas wspólna pasja do RP jeszcze zanim powstało cokolwiek innego. Dziś to też portfolio naszych realizacji.
+Ekipa, która stoi za projektami — połączyła nas wspólna pasja do RP jeszcze zanim powstało cokolwiek innego. To ta sama ekipa co NPK Studios, tylko strona portfolio.
 
 [![Strona](https://img.shields.io/badge/Strona-npkteam.pl-0f6fff?style=flat-square)](https://www.npkteam.pl/)
 [![Discord](https://img.shields.io/badge/Discord-Dołącz-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/npkstudios)
+[![Sklep](https://img.shields.io/badge/Sklep-Zobacz-1a1a1a?style=flat-square)](https://npkstudios.pl/products)
+[![Dokumentacja](https://img.shields.io/badge/Docs-docs.npkstudios.pl-1a1a1a?style=flat-square)](https://docs.npkstudios.pl)
 [![GitHub](https://img.shields.io/badge/GitHub-NPK--Studios-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NPK-Studios)
 
 </td>
