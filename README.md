@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./npk-sygnet.png" width="120" alt="NPK" />
+<img src="./npk-studios-logo.png" width="120" alt="NPK" />
 
 # Cześć, tu Konrad 👋
 
@@ -24,7 +24,7 @@ W FiveM siedzę od dłuższego czasu. Pierwsze doświadczenie zbierałem przy **
 <table>
 <tr>
 <td width="110" align="center">
-<img src="./npk-sygnet.png" width="60" alt="NPK sygnet">
+<img src="./npk-studios-logo.png" width="70" alt="NPK Studios">
 </td>
 <td>
 
@@ -39,7 +39,7 @@ Software house, w którym piszemy strony internetowe, boty Discord, skrypty Five
 </tr>
 <tr>
 <td width="110" align="center">
-<img src="./npk-sygnet.png" width="60" alt="NPK sygnet">
+<img src="./npk-team-logo.png" width="70" alt="NPK Team">
 </td>
 <td>
 
