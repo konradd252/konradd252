@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="./westrp-logo.png#gh-dark-mode-only" width="120" alt="WestRP" />
-<img src="./westrp-logo-dark.png#gh-light-mode-only" width="120" alt="WestRP" />
+<img src="./npk-sygnet.png" width="120" alt="NPK" />
 
 # Cześć, tu Konrad 👋
 
-**FiveM Developer • Właściciel WestRP • Członek NPK Team**
+**FiveM Developer • Członek NPK Team**
 
 ![Profile views](https://komarev.com/ghpvc/?username=konradd252&color=0f6fff&style=flat-square&label=Odwiedziny)
-[![Discord WestRP](https://img.shields.io/discord/0?color=5865F2&label=Discord%20WestRP&logo=discord&logoColor=white&style=flat-square)](https://discord.gg/jwFuBe6tU8)
 [![GitHub followers](https://img.shields.io/github/followers/konradd252?label=Obserwujący&style=flat-square&color=0f6fff&logo=github)](https://github.com/konradd252?tab=followers)
 
 </div>
@@ -17,7 +15,7 @@
 
 ## O mnie
 
-W FiveM siedzę od dłuższego czasu — pierwszy projekt, przy którym łapałem doświadczenie, to była **PlanetaRP**. Po kilku latach przerwy wróciłem do robienia serwerów, tym razem z nową ekipą i dużo większym tupetem. Programowania uczę się dopiero od niedawna, więc nie jestem żadnym wyjadaczem, ale się rozwijam. Efekt tego wszystkiego to **WestRP**, które prowadzę razem z **NPK Team** / **NPK Studios**.
+W FiveM siedzę od dłuższego czasu. Pierwsze doświadczenie zbierałem przy **PlanetaRP**, a po kilku latach przerwy wróciłem do robienia serwerów i prowadziłem **WestRP**. Oba projekty to dla mnie już przeszłość, a dziś rozwijam się razem z **NPK Team** / **NPK Studios**. Programowania uczę się dopiero od niedawna, więc nie jestem żadnym wyjadaczem, ale ciągle się rozwijam.
 
 <br>
 
@@ -26,26 +24,12 @@ W FiveM siedzę od dłuższego czasu — pierwszy projekt, przy którym łapałe
 <table>
 <tr>
 <td width="110" align="center">
-<img src="./westrp-logo.png" width="70" alt="WestRP logo">
-</td>
-<td>
-
-### WestRP
-Polski serwer **FiveM Roleplay** oparty w całości na autorskich skryptach. Bez whitelisty, bez egzaminów — wchodzisz i grasz. Serwer tworzy studio NPK Studios.
-
-[![Strona](https://img.shields.io/badge/Strona-westrp.pl-0f6fff?style=flat-square)](https://westrp.pl/)
-[![Discord](https://img.shields.io/badge/Discord-Dołącz-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/jwFuBe6tU8)
-
-</td>
-</tr>
-<tr>
-<td width="110" align="center">
 <img src="./npk-sygnet.png" width="60" alt="NPK sygnet">
 </td>
 <td>
 
 ### NPK Studios
-Software house stojący za WestRP. Piszemy strony internetowe, boty Discord, skrypty FiveM, pluginy do Minecrafta i modele 3D — od zera, bez gotowych paczek.
+Software house, w którym piszemy strony internetowe, boty Discord, skrypty FiveM, pluginy do Minecrafta i modele 3D — od zera, bez gotowych paczek.
 
 [![Strona](https://img.shields.io/badge/Strona-npkstudios.pl-0f6fff?style=flat-square)](https://npkstudios.pl/)
 [![Sklep](https://img.shields.io/badge/Sklep-Zobacz-1a1a1a?style=flat-square)](https://npkstudios.pl/products)
@@ -60,7 +44,7 @@ Software house stojący za WestRP. Piszemy strony internetowe, boty Discord, skr
 <td>
 
 ### NPK Team
-Ekipa, która stoi za projektami — połączyła nas wspólna pasja do RP jeszcze zanim powstało cokolwiek innego. To ta sama ekipa co NPK Studios, tylko strona portfolio.
+Ekipa, którą połączyła wspólna pasja do RP jeszcze zanim powstało cokolwiek innego. To ta sama ekipa co NPK Studios, tylko strona portfolio.
 
 [![Strona](https://img.shields.io/badge/Strona-npkteam.pl-0f6fff?style=flat-square)](https://www.npkteam.pl/)
 
@@ -70,11 +54,33 @@ Ekipa, która stoi za projektami — połączyła nas wspólna pasja do RP jeszc
 
 <br>
 
-## Stack
+## Dawne projekty
 
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" width="42" height="42" alt="Lua" title="Lua" />
-</p>
+Stare serwery FiveM, przy których zdobywałem doświadczenie. Nie robię ich już.
+
+- **WestRP** — polski serwer FiveM Roleplay na autorskich skryptach
+- **PlanetaRP** — mój pierwszy projekt w FiveM
+
+<br>
+
+## Umiejętności
+
+<table>
+<tr>
+<td align="center" width="140">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" width="42" height="42" alt="Lua" /><br>
+<b>Lua</b><br>50%
+</td>
+<td align="center" width="140">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="42" height="42" alt="C#" /><br>
+<b>C#</b><br>20%
+</td>
+<td align="center" width="140">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" /><br>
+<b>JavaScript</b><br>20%
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -89,7 +95,4 @@ Ekipa, która stoi za projektami — połączyła nas wspólna pasja do RP jeszc
 ## Kontakt
 
 [![E-mail](https://img.shields.io/badge/E--mail-konrad%40npkteam.pl-0f6fff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:konrad@npkteam.pl)
-[![Discord WestRP](https://img.shields.io/badge/Discord-WestRP-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jwFuBe6tU8)
 [![Discord NPK](https://img.shields.io/badge/Discord-NPK-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/npkstudios)
-
-</div>
