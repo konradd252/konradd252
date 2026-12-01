@@ -87,12 +87,15 @@ Stare serwery FiveM, przy których zdobywałem doświadczenie. Nie robię ich ju
 ## Statystyki
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=konradd252&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Statystyki GitHub" width="48%" />
+
+[![Repozytoria](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkonradd252&query=%24.public_repos&label=Repozytoria&style=for-the-badge&color=0f6fff&logo=github&logoColor=white)](https://github.com/konradd252?tab=repositories)
+[![Obserwujący](https://img.shields.io/github/followers/konradd252?label=Obserwuj%C4%85cy&style=for-the-badge&color=0f6fff&logo=github&logoColor=white)](https://github.com/konradd252?tab=followers)
+
 </div>
 
 <br>
 
 ## Kontakt
 
-[![E-mail](https://img.shields.io/badge/E--mail-konrad%40npkteam.pl-0f6fff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:konrad@npkteam.pl)
+[![E-mail](https://img.shields.io/badge/E--mail-konrad%40npkteam.pl-0f6fff?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjIiLz48cGF0aCBkPSJtMjIgNy0xMCA2TDIgNyIvPjwvc3ZnPg==)](mailto:konrad@npkteam.pl)
 [![Discord NPK](https://img.shields.io/badge/Discord-NPK-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/npkstudios)
